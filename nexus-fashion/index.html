@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="NEXUS FASHION — Beyond the ordinary. Discover futuristic fashion.">
+  <title>NEXUS FASHION | Beyond the Ordinary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="navbar">
+    <a class="logo" href="#">NEXUS<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#arrivals">New arrivals</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button class="bag-button" id="bagButton">
+      BAG <span id="bagCount">0</span>
+    </button>
+
+    <button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> THE FUTURE OF FASHION</div>
+
+        <h1>BEYOND<br>THE <span>ORDINARY.</span></h1>
+
+        <p>
+          Fashion has no limits. Explore a new dimension
+          of style, technology and self-expression.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#collections" class="primary-button">EXPLORE COLLECTIONS ↗</a>
+          <a href="#about" class="secondary-button">DISCOVER NEXUS</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>01</strong><small>NEW DIMENSION</small></div>
+          <div><strong>∞</strong><small>UNLIMITED STYLE</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="hero-glow"></div>
+
+        <div class="hero-object" id="heroObject">
+          <div class="shoe-sole"></div>
+          <div class="shoe-body">
+            <div class="shoe-upper"></div>
+            <div class="shoe-stripe"></div>
+            <div class="shoe-lace lace-one"></div>
+            <div class="shoe-lace lace-two"></div>
+            <div class="shoe-lace lace-three"></div>
+          </div>
+          <div class="shoe-shadow"></div>
+        </div>
+
+        <div class="floating-label label-top">NEXUS / 001</div>
+        <div class="floating-label label-bottom">ENGINEERED FOR TOMORROW</div>
+        <div class="hero-index">01 — 04</div>
+      </div>
+
+      <div class="scroll-indicator">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>FUTURE IS NOW ✳</span>
+        <span>DESIGN WITHOUT LIMITS ✳</span>
+        <span>REDEFINE YOURSELF ✳</span>
+        <span>FUTURE IS NOW ✳</span>
+        <span>DESIGN WITHOUT LIMITS ✳</span>
+        <span>REDEFINE YOURSELF ✳</span>
+      </div>
+    </section>
+
+    <section class="collections section" id="collections">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">01 / CURATED STYLE</span>
+          <h2>THE COLLECTION<span>.</span></h2>
+        </div>
+        <p>Designed for those who refuse to blend in.</p>
+      </div>
+
+      <div class="collection-grid">
+        <article class="collection-card card-large" data-tilt>
+          <div class="product-art jacket-art">
+            <div class="jacket-neck"></div>
+            <div class="jacket-shape"></div>
+            <div class="jacket-zip"></div>
+          </div>
+          <div class="card-info">
+            <span>COLLECTION 001</span>
+            <h3>FUTURE FORM</h3>
+            <a href="#arrivals">EXPLORE ↗</a>
+          </div>
+          <span class="card-number">01</span>
+        </article>
+
+        <article class="collection-card" data-tilt>
+          <div class="product-art shoe-art">
+            <div class="mini-shoe">
+              <div class="mini-sole"></div>
+              <div class="mini-upper"></div>
+            </div>
+          </div>
+          <div class="card-info">
+            <span>COLLECTION 002</span>
+            <h3>CYBER STEP</h3>
+            <a href="#arrivals">EXPLORE ↗</a>
+          </div>
+          <span class="card-number">02</span>
+        </article>
+
+        <article class="collection-card" data-tilt>
+          <div class="product-art glasses-art">
+            <div class="glasses">
+              <div></div><div></div>
+            </div>
+          </div>
+          <div class="card-info">
+            <span>COLLECTION 003</span>
+            <h3>VISION X</h3>
+            <a href="#arrivals">EXPLORE ↗</a>
+          </div>
+          <span class="card-number">03</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="arrivals section" id="arrivals">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">02 / JUST DROPPED</span>
+          <h2>NEW ARRIVALS<span>.</span></h2>
+        </div>
+        <p>Discover the latest from the NEXUS universe.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter active" data-filter="all">ALL ITEMS</button>
+        <button class="filter" data-filter="wear">APPAREL</button>
+        <button class="filter" data-filter="shoes">FOOTWEAR</button>
+        <button class="filter" data-filter="accessories">ACCESSORIES</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="shoes">
+          <div class="product-image product-one">
+            <span class="product-tag">NEW</span>
+            <div class="floating-sneaker">
+              <div class="sneaker-bottom"></div>
+              <div class="sneaker-top"></div>
+              <div class="sneaker-detail"></div>
+            </div>
+            <button class="quick-add" data-name="Nexus Air X">+ ADD TO BAG</button>
+          </div>
+          <div class="product-details">
+            <div><h3>NEXUS AIR X</h3><p>Futuristic footwear</p></div>
+            <strong>$129</strong>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="wear">
+          <div class="product-image product-two">
+            <span class="product-tag">LIMITED</span>
+            <div class="floating-shirt">
+              <div class="shirt-body"></div>
+              <div class="shirt-sleeve left"></div>
+              <div class="shirt-sleeve right"></div>
+            </div>
+            <button class="quick-add" data-name="Phantom Jacket">+ ADD TO BAG</button>
+          </div>
+          <div class="product-details">
+            <div><h3>PHANTOM JACKET</h3><p>Urban outerwear</p></div>
+            <strong>$189</strong>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="accessories">
+          <div class="product-image product-three">
+            <span class="product-tag">EXCLUSIVE</span>
+            <div class="floating-watch">
+              <div class="watch-face">N</div>
+              <div class="watch-band"></div>
+            </div>
+            <button class="quick-add" data-name="Nexus Time">+ ADD TO BAG</button>
+          </div>
+          <div class="product-details">
+            <div><h3>NEXUS TIME</h3><p>Future accessories</p></div>
+            <strong>$99</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="style-lab section" id="about">
+      <div class="lab-copy">
+        <span class="eyebrow">03 / INTERACTIVE EXPERIENCE</span>
+        <h2>YOUR STYLE.<br><span>YOUR UNIVERSE.</span></h2>
+        <p>
+          Choose a colour and transform the NEXUS experience.
+          Fashion is not just what you wear. It is how you express yourself.
+        </p>
+
+        <div class="color-picker">
+          <span>CHOOSE YOUR ENERGY</span>
+          <button class="color-dot cyan active" data-color="cyan" aria-label="Cyan"></button>
+          <button class="color-dot pink" data-color="pink" aria-label="Pink"></button>
+          <button class="color-dot green" data-color="green" aria-label="Green"></button>
+          <button class="color-dot orange" data-color="orange" aria-label="Orange"></button>
+        </div>
+      </div>
+
+      <div class="lab-visual" id="labVisual">
+        <div class="lab-ring"></div>
+        <div class="lab-ring ring-two"></div>
+        <div class="lab-core">N</div>
+        <span class="lab-caption">DESIGN YOUR DIMENSION</span>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <span class="eyebrow">NEXUS MANIFESTO</span>
+      <h2>DON'T FOLLOW<br>THE FUTURE.<br><span>WEAR IT.</span></h2>
+      <a href="#home" class="primary-button">BACK TO TOP ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#">NEXUS<span>.</span></a>
+    <p>BEYOND THE ORDINARY. © 2026 NEXUS FASHION.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="toast" id="toast">Added to bag</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
